@@ -1,39 +1,379 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KOKOSTUDIO</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Segoe UI', Arial, sans-serif;
-      background: linear-gradient(135deg, #1a1a2e, #16213e);
-      color: #fff;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-    }
-    .container { padding: 2rem; max-width: 700px; }
-    h1 { font-size: 3.5rem; margin-bottom: 1rem; color: #4fc3f7; letter-spacing: 2px; }
-    p { font-size: 1.2rem; line-height: 1.6; color: #ccc; margin-bottom: 2rem; }
-    .badge {
-      display: inline-block;
-      background: #4fc3f7;
-      color: #16213e;
-      padding: 0.5rem 1.5rem;
-      border-radius: 999px;
-      font-weight: bold;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOMADE — KOKO Studio | FPS Survie Post-Apocalyptique</title>
+<meta name="description" content="NOMADE, un FPS survie post-apocalyptique solo sous Unreal Engine 5, développé par KOKO Studio. 4 factions, gestion de colonie, monde ouvert 2,5 km².">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🏕️</text></svg>">
 </head>
 <body>
-  <div class="container">
-    <h1>🎬 KOKOSTUDIO</h1>
-    <p>Bienvenue sur le site officiel de <strong>KOKOSTUDIO</strong>, hébergé gratuitement avec <strong>GitHub Pages</strong>.</p>
-    <span class="badge">Site en ligne ✅</span>
+
+<!-- ══════════ NAVBAR ══════════ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="logo">KOKO<span>STUDIO</span></a>
+    <ul class="nav-links">
+      <li><a href="#univers">Univers</a></li>
+      <li><a href="#histoire">Histoire</a></li>
+      <li><a href="#factions">Factions</a></li>
+      <li><a href="#gameplay">Gameplay</a></li>
+      <li><a href="#technique">Technique</a></li>
+      <li><a href="#roadmap">Roadmap</a></li>
+      <li><a href="#studio">Studio</a></li>
+    </ul>
+    <a href="#wishlist" class="btn btn-accent nav-cta">Wishlist Steam</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#univers">Univers</a><a href="#histoire">Histoire</a><a href="#factions">Factions</a>
+  <a href="#gameplay">Gameplay</a><a href="#technique">Technique</a><a href="#roadmap">Roadmap</a><a href="#studio">Studio</a>
+</div>
+
+<!-- ══════════ HERO ══════════ -->
+<header id="hero">
+  <div class="cinema-bar top"></div>
+  <div class="rain"></div>
+  <div class="fog"></div>
+  <div class="hero-content">
+    <p class="hero-kicker reveal">KOKO STUDIO — STUDIO INDÉPENDANT FRANÇAIS</p>
+    <h1 class="hero-title reveal d1">NOMA<span>DE</span></h1>
+    <p class="hero-pitch reveal d2">« Un FPS survie post-apocalyptique où chaque ressource compte.
+      Survis seul — ou bâtis ta propre faction dans un monde hostile. »</p>
+    <div class="hero-tags reveal d3">
+      <span>FPS SURVIE</span><span>UNREAL ENGINE 5</span><span>PC · STEAM / EPIC</span><span>SOLO & NARRATIF</span>
+    </div>
+    <div class="hero-cta reveal d4">
+      <a href="#wishlist" class="btn btn-accent btn-lg">Ajouter à la wishlist</a>
+      <a href="#trailer" class="btn btn-ghost btn-lg">▶ Voir le prologue</a>
+    </div>
+    <div class="hero-stats reveal d5">
+      <div><strong data-count="2.5">0</strong><small>km² de monde ouvert</small></div>
+      <div><strong data-count="4">0</strong><small>factions jouables</small></div>
+      <div><strong data-count="60">0</strong><small>FPS cibles · 1080p</small></div>
+      <div><strong data-count="0">0</strong><small>€ de budget marketing</small></div>
+    </div>
+  </div>
+  <div class="cinema-bar bottom"></div>
+  <div class="scroll-hint">DÉFILER ▾</div>
+</header>
+
+<main>
+
+<!-- ══════════ UNIVERS ══════════ -->
+<section id="univers" class="section">
+  <div class="container">
+    <p class="sec-label reveal">// 01 — L'UNIVERS</p>
+    <h2 class="sec-title reveal">Un monde pris entre <em>l'eau</em> et <em>la cendre</em></h2>
+    <p class="sec-text reveal">Une guerre bactériologique a réveillé l'essence même du vivant : des mutants sont nés,
+      l'humanité s'est effondrée. Ce qui reste de la civilisation se bat pour l'eau potable, le carburant et le savoir.
+      Dans ce monde, <strong>quatre voies de survie</strong> s'opposent — et toi, tu choisis la tienne.</p>
+
+    <div class="grid grid-3 cards">
+      <article class="card reveal">
+        <div class="card-icon">🌫️</div>
+        <h3>Ambiance réaliste</h3>
+        <p>Semi-réalisme filmique inspiré de <em>The Last of Us</em>, <em>Son of the Forest</em>, <em>Fallout</em>,
+          <em>Rust</em> et <em>Red Dead Redemption 2</em>. Béton fissuré, métal rouillé, végétation qui reprend ses droits.</p>
+      </article>
+      <article class="card reveal d1">
+        <div class="card-icon">🧬</div>
+        <h3>L'origine de la catastrophe</h3>
+        <p>Un braquage militaire a détourné une arme bactériologique. Le virus s'est échappé d'un cargo en mer —
+          puis tout s'est effondré. Dix chapitres, une vérité enterrée.</p>
+      </article>
+      <article class="card reveal d2">
+        <div class="card-icon">🏚️</div>
+        <h3>Des biomes qui respirent</h3>
+        <p>Marais, forêts contaminées, jungle, plage, désert, montagne — et des lieux clés : la ville principale,
+          l'hôpital, la plateforme pétrolière, le bunker, le camp de montagne.</p>
+      </article>
+    </div>
+
+    <div class="biome-strip reveal">
+      <div class="biome" style="--g1:#1c3b2f;--g2:#0b1a14"><span>Marais</span></div>
+      <div class="biome" style="--g1:#25402a;--g2:#0e1a10"><span>Forêt</span></div>
+      <div class="biome" style="--g1:#173d33;--g2:#081a15"><span>Jungle</span></div>
+      <div class="biome" style="--g1:#3a3f33;--g2:#14150f"><span>Montagne</span></div>
+      <div class="biome" style="--g1:#2b4a55;--g2:#0d1a20"><span>Plage</span></div>
+      <div class="biome" style="--g1:#5a4630;--g2:#1f1710"><span>Désert</span></div>
+      <div class="biome" style="--g1:#3d3a42;--g2:#151318"><span>Cité fantôme</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ HISTOIRE ══════════ -->
+<section id="histoire" class="section section-alt">
+  <div class="container">
+    <p class="sec-label reveal">// 02 — L'HISTOIRE</p>
+    <h2 class="sec-title reveal">Dix chapitres vers la <em>vérité</em></h2>
+    <p class="sec-text reveal">L'intrigue principale suit un survivant accusé à tort. Le prologue gratuit —
+      <strong>le braquage maritime et le tribunal</strong> — plonge directement dans la tempête.</p>
+
+    <div class="timeline">
+      <div class="tl-item reveal"><span class="tl-num">01</span><div><h3>Attaque maritime</h3><p>Des mercenaires infiltrent furtivement un cargo militaire blindé. Des conteneurs étiquetés « CONFINEMENT MAXIMAL ».</p></div></div>
+      <div class="tl-item reveal"><span class="tl-num">02</span><div><h3>Développement du virus</h3><p>Le conteneur central s'ouvre. Une vapeur virale envahit le pont. Fièvre, vertiges, effondrement.</p></div></div>
+      <div class="tl-item reveal"><span class="tl-num">03</span><div><h3>Arrestation</h3><p>Le survivant est arrêté. L'officialisation de la catastrophe commence.</p></div></div>
+      <div class="tl-item reveal"><span class="tl-num">04</span><div><h3>Procès & expertise</h3><p>Un procès musclé : policier, journaliste, médecin légiste, avocat — chacun cache une part de la vérité.</p></div></div>
+      <div class="tl-item reveal"><span class="tl-num">05</span><div><h3>Falsification du dossier médical</h3><p>Les preuves sont truquées. La vérité devient une arme entre les mains puissantes.</p></div></div>
+      <div class="tl-item reveal"><span class="tl-num">06</span><div><h3>Révélation gouvernementale</h3><p>Diffuser, cacher, manipuler : la vérité sur l'origine du virus remonte à la surface.</p></div></div>
+      <div class="tl-item reveal"><span class="tl-num">07</span><div><h3>Révélation clé</h3><p>Un rapport fragmenté dans une base de données change tout.</p></div></div>
+      <div class="tl-item reveal"><span class="tl-num">08</span><div><h3>Stupeur & attaque organisée</h3><p>L'ennemi frappe là où ça fait mal : une attaque organisée change la donne.</p></div></div>
+      <div class="tl-item reveal"><span class="tl-num">09</span><div><h3>Attaque du tribunal</h3><p>Le dernier assaut. Le tribunal devient zone de guerre.</p></div></div>
+      <div class="tl-item reveal"><span class="tl-num">10</span><div><h3>Résultat</h3><p>Le monde a changé. Ta faction décide de la suite.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FACTIONS ══════════ -->
+<section id="factions" class="section">
+  <div class="container">
+    <p class="sec-label reveal">// 03 — LES FACTIONS</p>
+    <h2 class="sec-title reveal">Quatre doctrines. <em>Une survie.</em></h2>
+
+    <div class="grid grid-4 faction-grid">
+      <article class="faction-card reveal" style="--fc:#8a9a5b">
+        <div class="fc-tag">THE RUST FORTRESS</div>
+        <h3>Les Pilleurs</h3>
+        <p class="fc-philosophy">Loi du plus fort</p>
+        <p>Survie par la force et le pillage. Basés sur la plateforme pétrolière, ils mènent raids, rançons et conquêtes.</p>
+        <ul><li>Recrue → Lieutenant → Champion → Chef</li><li>Alliances temporaires possibles</li></ul>
+      </article>
+      <article class="faction-card reveal d1" style="--fc:#c9a227">
+        <div class="fc-tag">THE CHILDREN OF DUST</div>
+        <h3>Les Cultistes</h3>
+        <p class="fc-philosophy">Voie de la mutation</p>
+        <p>Fusion mystique avec le virus et les animaux infectés. Initiations, rituels, sacrifices. Aucune alliance possible.</p>
+        <ul><li>Novice → Élu → Bras droit → Prophète</li><li> Camp de montagne,Peak of Ascension</li></ul>
+      </article>
+      <article class="faction-card reveal d2" style="--fc:#5b8fa8">
+        <div class="fc-tag">THE REMNANT</div>
+        <h3>Les Scientifiques</h3>
+        <p class="fc-philosophy">Quête du savoir</p>
+        <p>Comprendre et maîtriser le virus. Exploration de laboratoires, collecte d'indices, essais sur virus.</p>
+        <ul><li>Apprenti → Chercheur → Conseiller → Directeur</li><li>Alliances avec Nomades & Pillards</li></ul>
+      </article>
+      <article class="faction-card reveal d3" style="--fc:#d97b3f">
+        <div class="fc-tag">THE DRIFTERS</div>
+        <h3>Les Nomades</h3>
+        <p class="fc-philosophy">La reconstruction</p>
+        <p>Mobilité et survie communautaire. Escortes, négociations, construction d'abris, exploration des routes et mangroves.</p>
+        <ul><li>Recrue → Protecteur → Guide → Leader</li><li> La voix de l'espoir</li></ul>
+      </article>
+    </div>
+
+    <div class="custom-faction reveal">
+      <div class="cf-text">
+        <p class="sec-label">// FACTION PERSONNALISABLE</p>
+        <h3>Ta propre communauté, <em>ton</em> drapeau</h3>
+        <p>Nom, symboles, couleurs, tenues — tout est choisi par le joueur. Recrute des PNJ aux compétences uniques
+          (médecin, guerrier, scientifique, explorateur), développe ton territoire et mène ta communauté
+          de 2 à 30 PNJ : des missions simples aux conflits majeurs entre factions.</p>
+        <div class="cf-steps">
+          <div><strong>2–3</strong><span>PNJ · missions simples</span></div>
+          <div><strong>+5</strong><span>missions croisées & raids</span></div>
+          <div><strong>+10</strong><span>constructions avancées</span></div>
+          <div><strong>20–30</strong><span>contrôle de zones</span></div>
+        </div>
+      </div>
+      <div class="cf-visual">
+        <div class="radar"><span></span><span></span><span></span><i></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ GAMEPLAY ══════════ -->
+<section id="gameplay" class="section section-alt">
+  <div class="container">
+    <p class="sec-label reveal">// 04 — LE GAMEPLAY</p>
+    <h2 class="sec-title reveal">Survivre. Fabriquer. <em>Dominer.</em></h2>
+
+    <div class="grid grid-3 cards">
+      <article class="card reveal"><div class="card-icon">🎯</div><h3>Combat FPS</h3>
+        <p>Tir, corps-à-corps, armes artisanales et récupérées. Matériaux en 5 paliers : du bois tendre au métal noble,
+          de la pierre brute au cristal.</p></article>
+      <article class="card reveal d1"><div class="card-icon">🔥</div><h3>Survie & besoins</h3>
+        <p>Faim, soif, fatigue, blessures. Filtres à eau, pompes, réservoirs — chaque évolution technologique
+          se fabrique, du tamis naturel à l'électrofiltration UV.</p></article>
+      <article class="card reveal d2"><div class="card-icon">🏗️</div><h3>Base building</h3>
+        <p>10 zones construibles : commerce, agriculture, habitations, défense, communication, médecine, industrie,
+          énergie, social, politique. Béton simple → composite futuriste.</p></article>
+      <article class="card reveal"><div class="card-icon">🚁</div><h3>Véhicules</h3>
+        <p>Hélicoptères, drones, gyrocoptères, ULM, SUV, motos, quads, camions blindés, pick-ups — et côté eau :
+          kayaks, bateaux à moteur, sous-marins légers.</p></article>
+      <article class="card reveal d1"><div class="card-icon">💹</div><h3>Économie dynamique</h3>
+        <p>Échanges et troc entre factions, économie vivante qui réagit aux choix du joueur.
+          Pas de microtransactions — l'immersion d'abord.</p></article>
+      <article class="card reveal d2"><div class="card-icon">🌧️</div><h3>Monde vivant</h3>
+        <p>Météo dynamique, cycle jour/nuit avec un soundscape qui bascule du silence à l'oppression,
+          mutants et IA ennemie, zones oppressantes : grottes, bunkers, hôpitaux.</p></article>
+    </div>
+
+    <div class="loop reveal">
+      <h3>La boucle de gameplay</h3>
+      <div class="loop-steps">
+        <div><b>EXPLORER</b><span>zones & loot</span></div><i>→</i>
+        <div><b>RÉCOLTER</b><span>ressources 5 paliers</span></div><i>→</i>
+        <div><b>FABRIQUER</b><span>crafting & blueprint</span></div><i>→</i>
+        <div><b>CONSTRUIRE</b><span>base & défense</span></div><i>→</i>
+        <div><b>COMBATTRE</b><span>mutants & raids</span></div><i>→</i>
+        <div><b>PROGRESSER</b><span>faction & récit</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ TECHNIQUE ══════════ -->
+<section id="technique" class="section">
+  <div class="container">
+    <p class="sec-label reveal">// 05 — TECHNIQUE & CINÉMATIQUE</p>
+    <h2 class="sec-title reveal">Un rendu <em>filmique</em>, optimisé pour tous</h2>
+
+    <div class="tech-grid">
+      <div class="tech-block reveal">
+        <h3>🎬 Direction cinématographique</h3>
+        <ul class="check-list">
+          <li>Ratio <strong>21:9 cinemascope</strong> avec bandes noires filmiques</li>
+          <li>Palette <strong>Teal & Orange</strong> désaturée (-25%), température 4800 K</li>
+          <li>Focales longues 85–135 mm, faible profondeur de champ (bokeh)</li>
+          <li>Grain argentique fin, chromatic aberration légère, bloom contrôlé</li>
+          <li>Pluie volumétrique, shaders de ruissellement (wetness), MetaHuman + SSS</li>
+          <li>Ombres Virtual Shadow Maps, Lumen / fallback SSR + baked lighting</li>
+        </ul>
+      </div>
+      <div class="tech-block reveal d1">
+        <h3>⚙️ Sous le capot — Unreal Engine 5</h3>
+        <ul class="check-list">
+          <li><strong>World Partition</strong> pour une map de 2,5 km²</li>
+          <li><strong>Nanite</strong> (environnement) & <strong>Virtual Textures</strong></li>
+          <li>DLSS / TSR intégrés pour les configs supérieures</li>
+          <li>Workflow IA complet : concept art, photogrammétrie, Audio2Face, scripts C++</li>
+        </ul>
+        <h3 style="margin-top:1.5rem">🎯 Configuration cible</h3>
+        <p class="mono">1080p · 60 FPS · RTX 2060 / 6 Go VRAM<br>16 Go RAM · CPU 6 cœurs</p>
+      </div>
+      <div class="tech-block reveal d2">
+        <h3>📊 Compatible avec 85 % du parc Steam</h3>
+        <p class="sec-text" style="margin-bottom:1rem">Analyse du Steam Hardware & Software Survey (sept. 2026)
+          croisée avec les specs minimum de NOMADE :</p>
+        <div class="hw-bar"><label>RAM ≥ 16 Go</label><div class="bar"><i style="--w:89.2%"></i></div><b>89,2 %</b></div>
+        <div class="hw-bar"><label>CPU ≥ 6 cœurs</label><div class="bar"><i style="--w:86.4%"></i></div><b>86,4 %</b></div>
+        <div class="hw-bar"><label>VRAM ≥ 6 Go</label><div class="bar"><i style="--w:84.6%"></i></div><b>84,6 %</b></div>
+        <div class="hw-bar"><label>Écran 1080p</label><div class="bar"><i style="--w:47.9%"></i></div><b>47,9 %</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ ROADMAP ══════════ -->
+<section id="roadmap" class="section section-alt">
+  <div class="container">
+    <p class="sec-label reveal">// 06 — PRODUCTION & STRATÉGIE</p>
+    <h2 class="sec-title reveal">Le modèle <em>Split-Release</em></h2>
+    <p class="sec-text reveal">Un prologue gratuit (45 min – 1 h : braquage maritime & tribunal) comme démo technique
+      et machine à wishlist — puis le jeu final, premium, à prix impulsif : <strong>13 € sur Steam / 11 € sur Epic</strong>.
+      Zéro budget marketing : que de la chirurgical.</p>
+
+    <div class="split-grid">
+      <div class="split-card free reveal">
+        <div class="sc-tag">PHASE 2.1 — GRATUIT</div>
+        <h3>Le Prologue</h3>
+        <ul>
+          <li>Démo technique grand public validée sous UE5</li>
+          <li>Conversion massive en wishlists Steam & Epic</li>
+          <li>Widget de redirection CTA vers le jeu final</li>
+          <li>Collecte de données crash & retours joueurs</li>
+        </ul>
+      </div>
+      <div class="split-card paid reveal d1">
+        <div class="sc-tag">PHASE 2.2 — PREMIUM</div>
+        <h3>Le Jeu Final</h3>
+        <ul>
+          <li>Achat unique 13 € / 11 € — pas de microtransaction</li>
+          <li>Kits de presse pour créateurs survie/craft/indé</li>
+          <li>Événement streamers : 48 h de diffusions synchronisées</li>
+          <li>DLC premium futurs + mises à jour gratuites</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="road-title reveal">Roadmap de production</h3>
+    <div class="roadmap">
+      <div class="rm-step reveal done"><b>Mise en place</b><span>Cahier des charges · 1–1,5 mois</span><i>✓ Terminé</i></div>
+      <div class="rm-step reveal"><b>Prototypage</b><span>Contrôles, tir, survie · 2–4 mois</span></div>
+      <div class="rm-step reveal"><b>Vertical Slice</b><span>Niveau complet représentatif · 3–4 mois</span></div>
+      <div class="rm-step reveal"><b>Alpha</b><span>Tous les systèmes intégrés · 4–5 mois</span></div>
+      <div class="rm-step reveal"><b>Bêta</b><span>Polissage & équilibrage · 1–2 mois</span></div>
+      <div class="rm-step reveal accent"><b>Release</b><span>Steam & Epic Store</span></div>
+      <div class="rm-step reveal"><b>Live Ops</b><span>Patchs toutes les 2 semaines</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ STUDIO ══════════ -->
+<section id="studio" class="section">
+  <div class="container">
+    <p class="sec-label reveal">// 07 — LE STUDIO</p>
+    <h2 class="sec-title reveal">KOKO Studio — le <em>Créateur Total</em></h2>
+    <blockquote class="quote reveal">« Seul aux commandes de tous les métiers de la création,
+      KOKO Studio réinvente le jeu indépendant français en transformant son savoir-faire
+      en un modèle reproductible, au service d'une vision artistique unique
+      et de la transmission de demain. »</blockquote>
+
+    <div class="grid grid-3 cards">
+      <article class="card reveal"><div class="card-icon">👤</div><h3>Un studio, une vision</h3>
+        <p>Studio indépendant français piloté en solo : direction artistique, game design, développement,
+          marketing et gestion réunis dans une seule personne amplifiée par l'IA générative.</p></article>
+      <article class="card reveal d1"><div class="card-icon">📘</div><h3>Le GDD universel</h3>
+        <p>Plus qu'un cahier des charges : un « livre blanc industriel » open-system, couplé au P.I.E
+          (Plan d'Installation d'Entreprise), pour structurer et lancer un jeu de A à Z.</p></article>
+      <article class="card reveal d2"><div class="card-icon">🎓</div><h3>Pôle formation (KS N)</h3>
+        <p>La méthodologie industrialisée deviendra une formation payante destinée aux futurs créateurs :
+          l'art de concevoir un jeu complet en solo grâce à l'agilité moderne et à l'IA.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ WISHLIST CTA ══════════ -->
+<section id="wishlist" class="cta-section">
+  <div class="rain"></div>
+  <div class="container cta-inner reveal">
+    <p class="sec-label light">// REJOINS LA RÉSISTANCE</p>
+    <h2>Le prologue arrive.<br><em>Sois prêt.</em></h2>
+    <p class="cta-sub">Ajoute NOMADE à ta wishlist sur Steam et sois informé de la sortie du prologue gratuit.</p>
+    <form class="cta-form" onsubmit="event.preventDefault(); this.querySelector('.ok').style.display='inline'; this.querySelector('button').disabled=true;">
+      <input type="email" placeholder="ton@email.fr" required>
+      <button type="submit" class="btn btn-accent">S'inscrire</button>
+      <span class="ok" style="display:none">✓ Inscrit. À bientôt, survivant.</span>
+    </form>
+    <div class="store-badges">
+      <span class="badge">STEAM</span><span class="badge">EPIC GAMES STORE</span><span class="badge">UNREAL ENGINE 5</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div>
+      <p class="logo">KOKO<span>STUDIO</span></p>
+      <p class="foot-note">Studio de développement de jeux vidéo indépendant français.
+        Projet phare : <strong>NOMADE</strong> — FPS survie post-apocalyptique.</p>
+    </div>
+    <div class="foot-links">
+      <a href="#univers">Univers</a><a href="#factions">Factions</a><a href="#gameplay">Gameplay</a>
+      <a href="#roadmap">Roadmap</a><a href="#studio">Studio</a>
+    </div>
+    <p class="foot-copy">© 2027 KOKO Studio — Tous droits réservés. N.A / NOMADE est une marque en développement.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
