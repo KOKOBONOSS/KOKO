@@ -67,3 +67,24 @@ const spyIO = new IntersectionObserver(entries => {
   });
 }, { rootMargin: '-40% 0px -55% 0px' });
 sections.forEach(s => spyIO.observe(s));
+// -- Son du hero (toggle) --
+const soundBtn = document.getElementById('soundToggle');
+const heroVideo = document.querySelector('.hero-video');
+if (soundBtn && heroVideo) {
+  soundBtn.addEventListener('click', () => {
+    heroVideo.muted = !heroVideo.muted;
+    if (!heroVideo.muted) heroVideo.play();
+    soundBtn.textContent = heroVideo.muted ? '\u{1F507}' : '\u{1F50A}';
+    soundBtn.classList.toggle('on', !heroVideo.muted);
+    soundBtn.setAttribute('aria-label', heroVideo.muted ? 'Activer le son' : 'Couper le son');
+    soundBtn.title = heroVideo.muted ? 'Activer le son' : 'Couper le son';
+  });
+  // Pause quand le hero quitte l'écran, reprise quand il revient
+  const heroIO = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { if (!heroVideo.muted) heroVideo.play(); }
+      else heroVideo.pause();
+    });
+  }, { threshold: 0.05 });
+  heroIO.observe(document.getElementById('hero'));
+}
